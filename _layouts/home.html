@@ -35,18 +35,7 @@ layout: default
   {%- if site.posts.size > 0 -%}
   <section class="posts" aria-labelledby="posts-heading">
     <h2 id="posts-heading" class="section-title">{% t global.posts %}</h2>
-    <ol class="post-list">
-      {%- for post in site.posts -%}
-      <li>
-        <a class="post-row" href="{{ post.url | relative_url }}">
-          <span class="post-no">{{ forloop.index | prepend: "00" | slice: -2, 2 }}</span>
-          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-          <span class="post-name">{{ post.title | escape }}</span>
-          <span class="post-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      {%- endfor -%}
-    </ol>
+    {%- include post-list.html -%}
   </section>
   {%- endif -%}
 </div>
