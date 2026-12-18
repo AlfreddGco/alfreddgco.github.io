@@ -1,6 +1,7 @@
 global:
   home: Home
   about: About
+  services: Services
   posts: Posts
   language: Language
   description: Designing systems that turn information into coordinated action across organizations and machines.

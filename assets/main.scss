@@ -185,6 +185,8 @@ a {
   text-transform: uppercase;
 }
 
+a.stamp { text-decoration: none; } // CTA on services page
+
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 210px;

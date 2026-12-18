@@ -1,6 +1,7 @@
 global:
   home: Inicio
   about: Acerca de
+  services: Servicios
   posts: Publicaciones
   language: Idioma
   description: Diseño sistemas que convierten información en acción coordinada entre organizaciones y máquinas.

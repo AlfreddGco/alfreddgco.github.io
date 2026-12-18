@@ -39,6 +39,7 @@ header_pages:
   - about.markdown
   - experience.markdown
   - posts.html
+  - services.markdown
 
 # Language settings
 languages: ["en", "es"]
