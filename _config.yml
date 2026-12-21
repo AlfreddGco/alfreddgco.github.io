@@ -45,6 +45,7 @@ header_pages:
 languages: ["en", "es"]
 default_lang: "en"
 exclude_from_localization: ["assets", "docs"]
+exclude_from_localizations: ["robots.txt"]
 
 # Exclude from processing.
 # The following items will not be processed, by default.

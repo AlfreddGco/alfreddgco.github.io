@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://alfredo.engineer/sitemap.xml
+Sitemap: https://alfredo.engineer/es/sitemap.xml
